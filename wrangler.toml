@@ -1,0 +1,17 @@
+name = "tts-voice-magic"
+main = "index.js"
+compatibility_date = "2025-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+[env.production]
+name = "tts-voice-magic"
+
+[env.staging]
+name = "tts-voice-magic-staging"
+
+[vars]
+# 可选：默认语音转录 Token，建议生产环境使用 wrangler secret 注入
+# SILICONFLOW_DEFAULT_TOKEN = ""
+
+[triggers]
+crons = []
